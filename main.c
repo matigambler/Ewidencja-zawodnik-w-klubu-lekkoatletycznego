@@ -58,7 +58,7 @@ void addRunner(Node **head){
     printf("Podaj rok urodzenia: ");
     scanf("%d", &lista->zawodnik.year);
     if(lista->zawodnik.year<= 0){
-        printf("Rok urodzenia musi byc dodatni!");
+        printf("Rok urodzenia musi byc dodatni!\n");
         free(lista);
         return;
     }
@@ -70,7 +70,7 @@ void addRunner(Node **head){
     else if(dystans==400) lista->zawodnik.konkurencja=bieg_400;
     else if(dystans==800) lista->zawodnik.konkurencja=bieg_800;
     else{
-        printf("Nieprawidlowy dystans!");
+        printf("Nieprawidlowy dystans!\n");
         free(lista);
         return;
     }
@@ -88,7 +88,7 @@ void addRunner(Node **head){
         }
         curr->next=lista;
     }
-    printf("Dodanow zawodnika!\n");
+    printf("Dodano zawodnika!\n");
 }
 
 int main(){
